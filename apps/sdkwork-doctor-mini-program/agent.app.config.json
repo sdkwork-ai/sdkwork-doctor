@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-doctor-mini-program",
+    "name": "sdkwork-doctor-mini-program",
+    "displayName": "SDKWork Doctor Mini Program",
+    "description": "Family private-doctor agent application: patient files for several household members, a conversation with the sdkwork-agents family doctor that the patient can end to generate a 病历, a tentative AI diagnosis the attending doctor confirms or amends, a separate doctor diagnosis, a directory of real human doctors with their employing hospital and full-time/part-time engagement, device-local visit records, and device diagnostics across PC, H5, Flutter, and the WeChat mini program.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-doctor",
+    "appType": "APP_UNIAPP",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-doctor",
+    "platform": "MP_WEIXIN",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "mini-program",
+    "framework": "mp-weixin",
+    "runtimes": [
+      "MP_WEIXIN"
+    ],
+    "deliveryModes": [
+      "WEB_URL"
+    ],
+    "defaultPlatform": "MP_WEIXIN",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "MP_WEIXIN"
+    ],
+    "installPlatforms": [
+      "MP_WEIXIN"
+    ]
+  }
+}

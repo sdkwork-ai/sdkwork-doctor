@@ -1,0 +1,20 @@
+{
+  "environment": "development",
+  "deploymentProfile": "cloud",
+  "profileId": "cloud.development",
+  "runtimeTarget": "browser",
+  "browserOriginMode": "cross-origin",
+  "cloudApiBaseUrl": "https://api-development.sdkwork.com",
+  "agentsApiBaseUrl": "",
+  "careDoctorDirectoryUrl": "",
+  "appApiBaseUrl": "https://api-dev.sdkwork.com",
+  "backendApiBaseUrl": "https://api-dev.sdkwork.com",
+  "driveAppApiBaseUrl": "https://api-dev.sdkwork.com",
+  "appbaseAppApiBaseUrl": "https://api-dev.sdkwork.com",
+  "deployAppApiBaseUrl": "https://api-dev.sdkwork.com",
+  "openApiBaseUrl": "https://api-dev.sdkwork.com",
+  "sdkBaseUrl": "https://api-dev.sdkwork.com",
+  "cloudApiBaseUrls": [
+    "https://api-dev.sdkwork.com"
+  ]
+}

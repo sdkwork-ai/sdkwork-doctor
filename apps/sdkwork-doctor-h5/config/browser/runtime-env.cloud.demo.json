@@ -1,0 +1,20 @@
+{
+  "environment": "demo",
+  "deploymentProfile": "cloud",
+  "profileId": "cloud.demo",
+  "runtimeTarget": "browser",
+  "browserOriginMode": "cross-origin",
+  "cloudApiBaseUrl": "https://api-demo.sdkwork.com",
+  "agentsApiBaseUrl": "",
+  "careDoctorDirectoryUrl": "",
+  "appApiBaseUrl": "https://api-demo.sdkwork.com",
+  "backendApiBaseUrl": "https://api-demo.sdkwork.com",
+  "driveAppApiBaseUrl": "https://api-demo.sdkwork.com",
+  "appbaseAppApiBaseUrl": "https://api-demo.sdkwork.com",
+  "deployAppApiBaseUrl": "https://api-demo.sdkwork.com",
+  "openApiBaseUrl": "https://api-demo.sdkwork.com",
+  "sdkBaseUrl": "https://api-demo.sdkwork.com",
+  "cloudApiBaseUrls": [
+    "https://api-demo.sdkwork.com"
+  ]
+}

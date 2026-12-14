@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-doctor-pc",
+    "name": "sdkwork-doctor-pc",
+    "displayName": "SDKWork Doctor Pc",
+    "description": "Family private-doctor agent application: patient files for several household members, a conversation with the sdkwork-agents family doctor that the patient can end to generate a 病历, a tentative AI diagnosis the attending doctor confirms or amends, a separate doctor diagnosis, a directory of real human doctors with their employing hospital and full-time/part-time engagement, device-local visit records, and device diagnostics across PC, H5, Flutter, and the WeChat mini program.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-doctor",
+    "appType": "APP_REACT",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-doctor",
+    "platform": "WEB",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "web",
+    "framework": "react",
+    "defaultPlatform": "WEB",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "WEB"
+    ],
+    "installPlatforms": [
+      "WEB"
+    ]
+  }
+}

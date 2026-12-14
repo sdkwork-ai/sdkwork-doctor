@@ -35,6 +35,20 @@ on:
         options:
           - all
           - browser
+          - desktop
+          - tablet-ipados
+          - tablet-android
+          - capacitor-ios
+          - capacitor-android
+          - flutter-ios
+          - flutter-android
+          - android-native
+          - ios-native
+          - harmony-native
+          - mini-program
+          - server
+          - container
+          - test-runner
       platform:
         description: Platform filter.
         required: true
@@ -42,8 +56,20 @@ on:
         type: choice
         options:
           - all
+          - linux
+          - windows
+          - macos
+          - android
+          - android-tablet
+          - ios
+          - ipados
+          - windows-tablet
           - web
           - h5
+          - h5-weixin
+          - harmony
+          - container
+          - mp-weixin
       architecture:
         description: Architecture filter.
         required: true
@@ -51,7 +77,12 @@ on:
         type: choice
         options:
           - all
+          - x64
+          - arm64
+          - armv7
           - universal
+          - wasm32
+          - noarch
       profile:
         description: Package profile filter.
         required: true
@@ -60,6 +91,15 @@ on:
         options:
           - all
           - browser
+          - server
+          - desktop
+          - mobile
+          - tablet
+          - mini-program
+          - container
+          - worker
+          - library
+          - test
       variant:
         description: Package variant filter.
         required: true
@@ -68,11 +108,17 @@ on:
         description: Package format filter.
         required: true
         default: all
+      oem_domain:
+        description: Explicit OEM domain for this OEM-hosting repository.
+        required: false
+        type: string
+        default: ''
       deploy:
         description: Run configured deployment environments after packaging.
         required: true
         default: false
         type: boolean
+
       sdkwork_appbase_ref:
         description: 'SDKWORK_APPBASE_REF dependency ref; blank falls back to the repository variable.'
         required: false
@@ -103,6 +149,7 @@ jobs:
       profile: ${{ github.event.inputs.profile || 'all' }}
       variant: ${{ github.event.inputs.variant || 'all' }}
       format: ${{ github.event.inputs.format || 'all' }}
+      oem_domain: ${{ github.event.inputs.oem_domain || vars.SDKWORK_OEM_DOMAIN }}
       publish_release: true
       upload_artifact: true
       deploy: ${{ github.event.inputs.deploy == 'true' || github.event_name == 'release' }}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-doctor-h5",
+    "name": "sdkwork-doctor-h5",
+    "displayName": "SDKWork Doctor H5",
+    "description": "Family private-doctor agent application: patient files for several household members, a conversation with the sdkwork-agents family doctor that the patient can end to generate a 病历, a tentative AI diagnosis the attending doctor confirms or amends, a separate doctor diagnosis, a directory of real human doctors with their employing hospital and full-time/part-time engagement, device-local visit records, and device diagnostics across PC, H5, Flutter, and the WeChat mini program.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-doctor",
+    "appType": "APP_REACT",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-doctor",
+    "platform": "H5",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "mobile",
+    "framework": "react-h5",
+    "runtimes": [
+      "H5"
+    ],
+    "deliveryModes": [
+      "WEB_URL"
+    ],
+    "defaultPlatform": "H5",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "H5"
+    ],
+    "installPlatforms": [
+      "H5"
+    ]
+  }
+}
