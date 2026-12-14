@@ -27,6 +27,8 @@ export default defineConfig(({ mode }) => {
   const outDir = resolveBrowserDistOutDir(environment, deploymentProfile);
 
   return {
+    // React must resolve to one instance: a second copy makes every hook in it read a null dispatcher.
+    resolve: { dedupe: ['react', 'react-dom'] },
     plugins: [
       react(),
       createBrowserRuntimeEnvVitePlugin({
