@@ -26,8 +26,8 @@
     "@sdkwork/doctor-pc-diagnostics": "workspace:*",
     "@sdkwork/doctor-pc-shell": "workspace:*",
     "i18next": "^26.3.6",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-i18next": "^17.0.11",
     "react-router-dom": "^7.17.0"
   },
