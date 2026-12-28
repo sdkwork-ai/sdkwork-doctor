@@ -4,17 +4,20 @@
   "profileId": "cloud.production",
   "runtimeTarget": "browser",
   "browserOriginMode": "cross-origin",
-  "cloudApiBaseUrl": "https://api-sdkwork.com",
+  "cloudApiBaseUrl": "https://api.aidaxuesheng.com",
   "agentsApiBaseUrl": "",
   "careDoctorDirectoryUrl": "",
-  "appApiBaseUrl": "https://api.sdkwork.com",
-  "backendApiBaseUrl": "https://api.sdkwork.com",
-  "driveAppApiBaseUrl": "https://api.sdkwork.com",
-  "appbaseAppApiBaseUrl": "https://api.sdkwork.com",
-  "deployAppApiBaseUrl": "https://api.sdkwork.com",
-  "openApiBaseUrl": "https://api.sdkwork.com",
-  "sdkBaseUrl": "https://api.sdkwork.com",
+  "appApiBaseUrl": "https://api.aidaxuesheng.com",
+  "backendApiBaseUrl": "https://api.aidaxuesheng.com",
+  "driveAppApiBaseUrl": "https://api.aidaxuesheng.com",
+  "appbaseAppApiBaseUrl": "https://api.aidaxuesheng.com",
+  "deployAppApiBaseUrl": "https://api.aidaxuesheng.com",
+  "openApiBaseUrl": "https://api.aidaxuesheng.com",
+  "sdkBaseUrl": "https://api.aidaxuesheng.com",
   "cloudApiBaseUrls": [
-    "https://api.sdkwork.com"
-  ]
+    "https://api.aidaxuesheng.com"
+  ],
+  "SDKWORK_OEM": "aidaxuesheng",
+  "SDKWORK_OEM_BINDING_SHA256": "602d7cfd006e4e59677b11fe149e485b18323e579a4a92ce0d77596b47358c9b",
+  "SDKWORK_BRAND_NAME": "爱大学生"
 }
