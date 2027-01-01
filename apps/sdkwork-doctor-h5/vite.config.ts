@@ -11,7 +11,7 @@ import { createBrowserRuntimeEnvVitePlugin } from '../../../sdkwork-specs/tools/
 const appRoot = path.dirname(fileURLToPath(import.meta.url));
 
 function readRuntimeDocument(profileId: string): unknown {
-  const file = path.join(appRoot, 'config', 'browser', 'runtime-env.' + profileId + '.example.json');
+  const file = path.join(appRoot, 'config', 'browser', 'runtime-env.' + profileId + '.json');
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 

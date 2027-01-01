@@ -25,7 +25,7 @@ interface BrowserRuntimeDocument {
  */
 function readRuntimeDocument(mode: string): BrowserRuntimeDocument {
   const profileId = mode.includes('.') ? mode : 'standalone.development';
-  const file = path.join(appRoot, 'config', 'browser', 'runtime-env.' + profileId + '.example.json');
+  const file = path.join(appRoot, 'config', 'browser', 'runtime-env.' + profileId + '.json');
   return JSON.parse(fs.readFileSync(file, 'utf8')) as BrowserRuntimeDocument;
 }
 

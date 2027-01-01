@@ -12,6 +12,7 @@
     "@sdkwork/sdk-common": "workspace:*"
   },
   "scripts": {
+    "prod": "node ../sdkwork-specs/tools/oem-browser-online-dev.mjs --root . --deployment-profile cloud --environment production",
     "dev": "pnpm dev:standalone",
     "dev:standalone": "node scripts/dev-session.mjs start --deployment-profile standalone --environment development",
     "dev:cloud": "node scripts/dev-session.mjs start --deployment-profile cloud --environment development",
