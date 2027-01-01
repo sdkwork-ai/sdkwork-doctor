@@ -16,7 +16,7 @@
     "identifiers": {
       "packageName": null,
       "bundleId": null,
-      "desktopAppId": "com.sdkwork.sdkwork-doctor.desktop",
+      "desktopAppId": "com.sdkwork.doctor",
       "containerImage": "registry.sdkwork.com/apps/sdkwork-doctor"
     }
   },
